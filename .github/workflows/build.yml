@@ -35,7 +35,7 @@ jobs:
         run: poetry install
 
       - name: Build Executable
-        uses: Nuitka/Nuitka-Action@main
+        uses: Nuitka/Nuitka-Action@2a4d34cca5e66e5b6604b13f93356965a6bf6bc9 # main
         with:
           nuitka-version: main
           enable-plugins: pyside6
